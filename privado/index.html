@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>JTA · Consultoría Privada 2027</title>
+<meta name="claude:search" content="Portafolio editorial de servicios de asesoría de imagen, en formato revista vertical tamaño carta. Se recorre página a página: portada, manifiesto, paquetes Virtual, Presencial y Signature, comparativa, formación, condiciones y contacto. Estética sobria en marfil, lino y gris oscuro con acentos en rojo y dorado.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  JTA · Portafolio Consultoría Privada 2027
+  Formato: carta 612 × 792 px. Imágenes exportadas a 2x de su caja (sin reescalado).
+  Sistema tomado de jenniferteasesora.com (css/jta.css).
+-->
+<style>
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Regular.woff2) format("woff2");font-weight:400;font-style:normal}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Acumin Pro";src:url(assets/fonts/AcuminPro-Regular.woff2) format("woff2");font-weight:400;font-style:normal}
+@font-face{font-family:"Acumin Pro";src:url(assets/fonts/AcuminPro-Italic.woff2) format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Acumin Pro";src:url(assets/fonts/AcuminPro-Bold.woff2) format("woff2");font-weight:700;font-style:normal}
+@font-face{font-family:"Better Chill";src:url(assets/fonts/BetterChill.woff2) format("woff2")}
+
+:root{
+  /* Paleta jenniferteasesora.com */
+  --ivory:#F7F4EF; --linen:#E4E2D4; --linen-soft:#EEEBE1;
+  --ink:#1D1E20; --gunmetal:#414042; --graphite:#2E2D2F; --muted:#66645F;
+  --line:#D6D2C4; --red:#A71C21; --gold:#A88F5C;
+  --on-dark:rgba(247,244,239,.88); --on-dark-2:rgba(247,244,239,.62); --line-dark:rgba(247,244,239,.18);
+  --g-dark:linear-gradient(165deg,#414042 0%,#2E2D2F 46%,#1D1E20 100%);
+  --serif:"Instrument Serif",Georgia,serif; --sans:"Acumin Pro","Helvetica Neue",Arial,sans-serif; --script:"Better Chill",cursive;
+  --W:612px; --H:792px; --m:44px;
+}
+@page{size:612pt 792pt;margin:0} /* carta Adobe: 612 × 792 pt */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#c9c6bd}
+body{font-family:var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{position:relative;width:var(--W);height:var(--H);margin:0 auto 24px;background:var(--ivory);overflow:hidden;break-after:page}
+@media print{html,body{background:none}.page{margin:0;zoom:1.333333}}
+.linen{background:var(--linen)}
+.dark{background:var(--g-dark);color:var(--ivory)}
+
+/* cabecera y pie */
+.rh,.rf{position:absolute;left:var(--m);right:var(--m);display:flex;justify-content:space-between;align-items:center;font-size:9px;letter-spacing:.04em;color:var(--gunmetal);z-index:5}
+.rh{top:26px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+.rf{bottom:22px}
+.rf .pg{font-family:var(--serif);font-style:italic;letter-spacing:0;text-transform:none;font-size:13px;color:var(--red)}
+.dark .rh,.dark .rf,.onphoto .rh,.onphoto .rf{color:var(--on-dark-2);border-color:var(--line-dark)}
+.dark .rf .pg,.onphoto .rf .pg{color:var(--on-dark)}
+
+.c{position:absolute;left:var(--m);right:var(--m)}
+.eyebrow{font-family:var(--serif);font-style:italic;font-size:14px;letter-spacing:0;line-height:1.2;color:var(--gunmetal)}
+.dark .eyebrow,.onphoto .eyebrow{color:var(--on-dark-2)}
+.num{font-family:var(--serif);font-style:italic;color:var(--red);font-size:24px;line-height:1;display:inline-block;padding-top:7px;border-top:1px solid currentColor;width:44px}
+.dark .num,.onphoto .num{color:var(--ivory)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em;line-height:1.03;text-wrap:balance}
+h2{font-size:44px}
+h3{font-size:21px;line-height:1.12}
+em.r{font-style:italic;color:var(--red)}
+.dark em.r,.onphoto em.r{color:var(--ivory)}
+p{margin:0}
+.lead{font-family:var(--serif);font-size:19px;line-height:1.24;text-wrap:pretty}
+.body{font-size:11.5px;line-height:1.6;color:var(--gunmetal);text-wrap:pretty}
+.dark .body,.onphoto .body{color:var(--on-dark)}
+.small{font-size:9.5px;line-height:1.55;color:var(--muted)}
+.dark .small,.onphoto .small{color:var(--on-dark-2)}
+.gold-rule{height:1px;background:var(--gold);width:44px}
+
+.ph{position:absolute;overflow:hidden;background:var(--linen)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+ul.inc{list-style:none;margin:0;padding:0}
+ul.inc li{position:relative;padding:6.5px 0 6.5px 20px;border-bottom:1px solid var(--line);font-size:10.5px;line-height:1.42;color:var(--ink)}
+ul.inc li::before{content:"";position:absolute;left:2px;top:13px;width:9px;height:1px;background:var(--gold)}
+ul.inc li b{font-weight:700}
+.dark ul.inc li{color:var(--on-dark);border-color:var(--line-dark)}
+
+.frame{position:relative;padding:22px 26px;background:var(--linen-soft)}
+.frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(168,143,92,.55);pointer-events:none}
+
+.row{display:grid;grid-template-columns:62px 1fr;padding:15px 0;border-bottom:1px solid var(--line)}
+.row .num{font-size:19px;width:34px;padding-top:5px}
+.row h3{font-size:19px}
+.row .body{font-size:10.5px;margin-top:4px}
+.script{font-family:var(--script);font-weight:400;line-height:1}
+.shade{position:absolute;inset:0}
+.c.frame{position:absolute}
+
+/* v3 · palabras clave en script con subrayado hecho a mano */
+.kw{position:relative;display:inline-block;font-family:var(--script);font-style:normal;font-weight:400;color:var(--red);font-size:1.42em;line-height:.6;letter-spacing:0;padding:0 .04em .14em;white-space:nowrap;vertical-align:-.02em}
+.kw .ul{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.3em;overflow:visible;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.kw .ul path{vector-effect:non-scaling-stroke}
+.kw .ul .ul2{stroke-width:.8;opacity:.75}
+.dark .kw,.onphoto .kw{color:var(--ivory)}
+.kw{margin-left:.14em}
+h1 .kw{margin-left:.3em}
+h2:has(.kw){padding-bottom:.24em}
+/* v3 · iconografía de línea (misma gramática que la web) */
+ul.inc li{padding-left:27px}
+ul.inc li::before{display:none}
+ul.inc li .ic{position:absolute;left:0;top:5px;width:15px;height:15px;fill:none;stroke:var(--gold);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+/* v3 · medallas de nivel */
+.numrow{display:flex;align-items:flex-end;gap:14px}
+.medal{display:inline-block;vertical-align:bottom}
+.cmp th .medal{margin-bottom:5px}
+
+/* v4 · círculo hecho a mano */
+.kc{padding:0 .12em .02em;margin-left:.22em;margin-right:.08em}
+.kc .circ{position:absolute;left:-14%;top:-30%;width:128%;height:142%;overflow:visible;fill:none;stroke:var(--gold);stroke-width:1.4;stroke-linecap:round}
+.kc .circ path{vector-effect:non-scaling-stroke}
+.dark .kc .circ,.onphoto .kc .circ{stroke:var(--gold)}
+/* v4 · iconos en marco */
+ul.inc li{padding:7px 0 7px 36px;min-height:36px;display:flex;flex-direction:column;justify-content:center}
+ul.inc li .ic{left:0;top:50%;transform:translateY(-50%);width:24px;height:24px;padding:4px;border:1px solid var(--gold);stroke:var(--gunmetal);stroke-width:1.15;background:transparent}
+.dark ul.inc li .ic{stroke:var(--ivory);border-color:rgba(168,143,92,.8)}
+ul.inc li{display:block;min-height:31px;padding:5px 0 5px 34px}
+ul.inc li .ic{width:22px;height:22px;padding:3.5px}
+
+/* v5 · énfasis en rojo; subrayado recto de una línea */
+.kc .circ,.dark .kc .circ,.onphoto .kc .circ{stroke:var(--red);stroke-width:1.6}
+.kw .ul-r{bottom:-.02em;height:.2em;stroke-width:1.6}
+.kw .ul-r path{stroke:var(--red)}
+.dark .kw .ul-r path,.onphoto .kw .ul-r path{stroke:var(--ivory)}
+</style>
+</head>
+<body>
+
+<!-- 01 PORTADA -->
+<section class="page onphoto">
+  <div class="ph" style="inset:0"><img src="assets/img/portada.jpg" alt="Jennifer Garcés"></div>
+  <div class="shade" style="background:linear-gradient(180deg,rgba(29,30,32,.5) 0%,rgba(29,30,32,0) 24%,rgba(29,30,32,0) 46%,rgba(29,30,32,.85) 76%,rgba(29,30,32,.95) 100%)"></div>
+  <img class="c" src="assets/logo/firma-ivory.svg" style="top:30px;left:50%;right:auto;transform:translateX(-50%);width:200px" alt="Jennifer Garcés">
+  <div class="c" style="bottom:70px;color:var(--ivory)">
+    <div class="eyebrow" style="margin-bottom:14px">Portafolio de servicios · 2027</div>
+    <h1 style="font-size:76px;line-height:.98">Consultoría<br><em class="r">privada</em></h1>
+    <div style="display:flex;gap:14px;align-items:center;margin-top:20px">
+      <div class="gold-rule" style="width:32px"></div>
+      <div style="font-size:10px;letter-spacing:.03em;white-space:nowrap;color:var(--on-dark)">Imagen estratégica · Marca personal · Presencia ejecutiva</div>
+    </div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span>Firma boutique · Bogotá</span></div>
+</section>
+
+<!-- 02 MANIFIESTO -->
+<section class="page">
+  <div class="rh"><span>JTA · Consultoría privada</span><span>Manifiesto</span></div>
+  <div class="c" style="top:82px">
+    <div class="eyebrow" style="margin-bottom:16px">Nuestra filosofía</div>
+    <h2 style="font-size:46px">Tu imagen debe hablar de ti, <em class="r">no convertirte en alguien más.</em></h2>
+    <p class="body" style="margin-top:18px;max-width:430px">En JTA construimos una estrategia personal que conecta tu identidad, tus objetivos y tu manera de vivir con una presencia auténtica, elegante y coherente.</p>
+  </div>
+  <div class="ph" style="left:48px;right:48px;top:420px;height:300px"><img src="assets/img/manifiesto.jpg" alt=""></div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">02</span></div>
+</section>
+
+<!-- 03 LA FIRMA -->
+<section class="page linen">
+  <div class="ph" style="left:0;top:0;width:250px;height:792px"><img src="assets/img/firma.jpg" alt="Jennifer Garcés"></div>
+  <div class="rh" style="left:282px"><span>JTA</span><span>La firma</span></div>
+  <div class="c" style="left:282px;top:82px">
+    <div class="eyebrow" style="margin-bottom:14px">Una firma boutique</div>
+    <h2 style="font-size:38px">Una atención <em class="r">a tu medida.</em></h2>
+    <p class="body" style="margin-top:16px">Trabajamos con mujeres y hombres, profesionales, empresarios y líderes que desean tomar decisiones de imagen con criterio.</p>
+    <p class="body" style="margin-top:10px">Nuestro enfoque combina análisis técnico, sensibilidad estética y herramientas de comunicación aplicables a la vida cotidiana.</p>
+    <div style="margin-top:22px;border-top:1px solid var(--ink)">
+      <div style="display:grid;grid-template-columns:88px 1fr;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline"><span class="eyebrow" style="font-size:12px">Modalidad</span><span style="font-family:var(--serif);font-size:16px">Presencial · Virtual</span></div>
+      <div style="display:grid;grid-template-columns:88px 1fr;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline"><span class="eyebrow" style="font-size:12px">Alcance</span><span style="font-family:var(--serif);font-size:16px">Nacional e internacional</span></div>
+      <div style="display:grid;grid-template-columns:88px 1fr;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline"><span class="eyebrow" style="font-size:12px">Idiomas</span><span style="font-family:var(--serif);font-size:16px">Español · Inglés</span></div>
+      <div style="display:grid;grid-template-columns:88px 1fr;padding:9px 0;border-bottom:1px solid var(--line);align-items:baseline"><span class="eyebrow" style="font-size:12px">Trayectoria</span><span style="font-family:var(--serif);font-size:16px">Desde 2017</span></div>
+    </div>
+  </div>
+  <div class="c" style="left:282px;bottom:60px">
+    <img src="assets/logo/firma-red.svg" style="width:140px;margin-left:-6px" alt="">
+    <p class="small" style="margin-top:4px"><b style="color:var(--ink)">Jennifer Garcés</b> · Fundadora y Directora General. Economista, MBA y Máster en Marketing, con trayectoria entre Europa y Latinoamérica en entornos corporativos internacionales y hotelería de lujo.</p>
+  </div>
+  <div class="rf" style="left:282px"><span>Jennifer Te Asesora</span><span class="pg">03</span></div>
+</section>
+
+<!-- 04 ÍNDICE -->
+<section class="page">
+  <div class="rh"><span>JTA · Consultoría privada</span><span>Contenido</span></div>
+  <div class="c" style="top:88px">
+    <div class="eyebrow" style="margin-bottom:16px">Elige tu experiencia</div>
+    <h2>Cinco caminos, <em class="r">un mismo criterio.</em></h2>
+  </div>
+  <div class="c" style="top:270px;border-top:1px solid var(--ink)">
+    <div style="display:grid;grid-template-columns:56px 1fr 40px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)"><span class="num" style="border:0;padding:0;width:auto">01</span><div><div style="font-family:var(--serif);font-size:23px;line-height:1.1">Asesoría de Imagen Estratégica Virtual</div><div class="small" style="margin-top:3px">Orientación personalizada desde cualquier lugar.</div></div><span class="eyebrow" style="text-align:right;font-size:11px">p. 06</span></div>
+    <div style="display:grid;grid-template-columns:56px 1fr 40px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)"><span class="num" style="border:0;padding:0;width:auto">02</span><div><div style="font-family:var(--serif);font-size:23px;line-height:1.1">Asesoría de Imagen Estratégica Presencial</div><div class="small" style="margin-top:3px">Análisis integral, sin acompañamiento de compras.</div></div><span class="eyebrow" style="text-align:right;font-size:11px">p. 08</span></div>
+    <div style="display:grid;grid-template-columns:56px 1fr 40px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)"><span class="num" style="border:0;padding:0;width:auto">03</span><div><div style="font-family:var(--serif);font-size:23px;line-height:1.1">The Signature Experience</div><div class="small" style="margin-top:3px">Transformación integral con dos jornadas de Personal Shopping.</div></div><span class="eyebrow" style="text-align:right;font-size:11px">p. 10</span></div>
+    <div style="display:grid;grid-template-columns:56px 1fr 40px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)"><span class="num" style="border:0;padding:0;width:auto">04</span><div><div style="font-family:var(--serif);font-size:23px;line-height:1.1">JTA Academy</div><div class="small" style="margin-top:3px">Formación especializada.</div></div><span class="eyebrow" style="text-align:right;font-size:11px">p. 15</span></div>
+    <div style="display:grid;grid-template-columns:56px 1fr 40px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)"><span class="num" style="border:0;padding:0;width:auto">05</span><div><div style="font-family:var(--serif);font-size:23px;line-height:1.1">Experiencias exclusivas</div><div class="small" style="margin-top:3px">Encuentros de estilo y aprendizaje.</div></div><span class="eyebrow" style="text-align:right;font-size:11px">p. 16</span></div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">04</span></div>
+</section>
+
+<!-- 05 DISCRECIÓN -->
+<section class="page dark">
+  <div class="rh"><span>JTA · Consultoría privada</span><span>Discreción</span></div>
+  <div class="c" style="top:50%;transform:translateY(-50%);text-align:center">
+    <img src="assets/logo/firma-ivory.svg" style="width:150px;opacity:.85" alt="">
+    <div class="gold-rule" style="margin:28px auto"></div>
+    <h2 style="font-size:46px">La discreción es parte de <em class="r">nuestra</em> <span class="kw">filosofía.<svg class="ul ul-r" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10H198"/></svg></span></h2>
+    <p class="body" style="margin:24px auto 0;max-width:400px">Tus datos, fotografías y resultados se tratan de manera confidencial. No utilizamos tu imagen con fines promocionales sin autorización expresa.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">05</span></div>
+</section>
+
+<!-- 06 VIRTUAL · APERTURA -->
+<section class="page">
+  <div class="ph" style="left:0;right:0;top:0;height:430px"><img src="assets/img/virtual.jpg" alt="Jennifer Garcés"></div>
+  <div class="c" style="top:466px">
+    <div class="numrow"><span class="num">01</span><svg class="medal" width="36" height="47" viewBox="0 0 40 52" aria-label="Nivel bronce"><defs><linearGradient id="mo01" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D6B089"/><stop offset=".38" stop-color="#A97C4E"/><stop offset=".55" stop-color="#7A5434"/><stop offset=".72" stop-color="#5C3E25"/><stop offset="1" stop-color="#C08F60"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#5C3E25"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mo01)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg></div>
+    <div class="eyebrow" style="margin:14px 0 10px">Consultoría virtual</div>
+    <h2 style="font-size:40px">Asesoría de Imagen Estratégica <span class="kw kc">Virtual<svg class="circ" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M128 5C86 1 30 4 11 20 -4 33 20 52 84 55c62 3 108-4 112-22 4-17-34-28-84-29-30-.6-56 2-74 7"/></svg></span></h2>
+    <p class="body" style="margin-top:16px;max-width:470px">Ideal para quienes desean renovar su imagen, definir su estilo o ganar claridad al vestir sin desplazarse. La consultoría se adapta a tus objetivos y a las posibilidades de observación a distancia.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">06</span></div>
+</section>
+
+<!-- 07 VIRTUAL · INCLUYE -->
+<section class="page">
+  <div class="rh"><span>01 · Consultoría virtual</span><span>Qué incluye</span></div>
+  <div class="c" style="top:70px">
+    <h3 style="font-size:28px;margin-bottom:10px">Qué incluye</h3>
+    <ul class="inc">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v11h-9l-5 4v-4h-3Z"/><path d="M7.5 9h9M7.5 12h5"/></svg><b>Entrevista inicial:</b> estilo de vida, necesidades, preferencias y objetivos.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h5v17H4Z"/><path d="m9 7.5 4.3-2.3 6.2 12.4-4.6 2.4"/><path d="M6.5 17.5h0"/></svg><b>Análisis de estilo y orientación de colorimetría virtual</b>, sujeta a la iluminación y calidad de las imágenes.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 6 20.5M12 3.5l6 17"/><path d="M8.3 14h7.4"/><path d="M10.6 3.5h2.8"/></svg><b>Estudio de proporciones</b> corporales y faciales a partir de la información e imágenes aportadas.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.2a2 2 0 1 1 2 2v2.3"/><path d="M12 10.5 3 17h18Z"/></svg><b>Recomendaciones</b> de siluetas, cortes, colores, accesorios y combinaciones.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 21 12 12 21 3 12Z"/><path d="m14.5 9.5-1.6 3.4-3.4 1.6 1.6-3.4Z"/></svg><b>Orientación de imagen</b> personal y profesional.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14v17H5Z"/><path d="M12 3.5v17M10 10.5v3M14 10.5v3M5 17.5h14"/></svg><b>Fondo de armario inteligente:</b> prendas esenciales, combinaciones y prioridades de compra según tu estilo de vida.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 21V12.5h7V21Z"/><path d="M10 12.5V7.8L14 4v8.5"/><path d="M8.5 16h7"/></svg><b>Belleza estratégica:</b> cabello, maquillaje o grooming, monturas ópticas y accesorios.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 15 6.5 12 9.5 9 6.5Z"/><path d="M5.5 20.5 7.5 12.5h9l2 8"/></svg><b>Comunicación no verbal</b>, etiqueta social y códigos de vestimenta para tus contextos.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 3.5 6 6-5 2.2-3.2-3.2Z"/><path d="m12.3 8.5-8.3 8.3 3.2 3.2 8.3-8.3"/></svg><b>Taller práctico de automaquillaje</b> de 2 h 30 min, adaptado a la modalidad virtual: preparación de piel, tonos, aplicación y un maquillaje favorecedor.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4ZM13 4h7v7h-7ZM4 13h7v7H4ZM13 13h7v7h-7Z"/></svg><b>Lookbook integrado</b> en tu Style Book: referencias visuales de combinaciones y prendas clave.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v15H4Z"/><path d="M4 10h16M8 3v5M16 3v5"/><path d="m9.5 15 2 2 3.5-3.5"/></svg><b>Seguimiento virtual a los 30 días</b> para revisar la aplicación de las recomendaciones y resolver dudas.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h13v17H6l-1.5-1.5V5Z"/><path d="M4.5 19V5M12.5 3.5v7l2-1.6 2 1.6v-7"/></svg><b>Style Book personalizado:</b> resultados del diagnóstico, color, proporciones, estilo, accesorios y orientaciones de imagen.</li>
+    </ul>
+  </div>
+  <div class="c frame" style="bottom:56px">
+    <div class="eyebrow" style="margin-bottom:8px;color:var(--red)">Qué te llevas</div>
+    <p class="lead" style="font-size:18px">Una hoja de ruta para elegir prendas con intención, aprovechar mejor tu guardarropa y proyectar una imagen coherente.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">07</span></div>
+</section>
+
+<!-- 08 PRESENCIAL · APERTURA -->
+<section class="page linen">
+  <div class="c" style="top:60px">
+    <div class="numrow"><span class="num">02</span><svg class="medal" width="36" height="47" viewBox="0 0 40 52" aria-label="Nivel plata"><defs><linearGradient id="mo02" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F4F2"/><stop offset=".38" stop-color="#CFCFCB"/><stop offset=".55" stop-color="#9C9C98"/><stop offset=".72" stop-color="#6E6E6B"/><stop offset="1" stop-color="#DEDEDA"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#6E6E6B"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mo02)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg></div>
+    <div class="eyebrow" style="margin:14px 0 10px">Consultoría presencial</div>
+    <h2 style="font-size:40px">Asesoría de Imagen Estratégica <span class="kw kc">Presencial<svg class="circ" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M128 5C86 1 30 4 11 20 -4 33 20 52 84 55c62 3 108-4 112-22 4-17-34-28-84-29-30-.6-56 2-74 7"/></svg></span></h2>
+    <p class="body" style="margin-top:16px;max-width:480px">Una experiencia de autoconocimiento y refinamiento de imagen que permite observar directamente tus características, analizar tu guardarropa y construir una estrategia adaptada a tus contextos personales y profesionales.</p>
+  </div>
+  <div class="ph" style="left:48px;right:0;bottom:0;height:380px"><img src="assets/img/presencial.jpg" alt="Jennifer Garcés con muestras de color"></div>
+  <div class="eyebrow" style="position:absolute;left:62px;bottom:16px;color:var(--ivory);font-size:13px;z-index:3">Colorimetría presencial</div>
+</section>
+
+<!-- 09 PRESENCIAL · INCLUYE -->
+<section class="page">
+  <div class="rh"><span>02 · Consultoría presencial</span><span>Qué incluye</span></div>
+  <div class="c" style="top:66px">
+    <h3 style="font-size:28px;margin-bottom:8px">Qué incluye</h3>
+    <ul class="inc">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v11h-9l-5 4v-4h-3Z"/><path d="M7.5 9h9M7.5 12h5"/></svg><b>Entrevista y diagnóstico</b> estratégico de imagen.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h5v17H4Z"/><path d="m9 7.5 4.3-2.3 6.2 12.4-4.6 2.4"/><path d="M6.5 17.5h0"/></svg><b>Colorimetría presencial:</b> colores y contrastes favorecedores.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5l-1 6 4.5 11h-12l4.5-11Z"/><path d="M10.5 9.5h3"/></svg><b>Morfología corporal:</b> proporciones, líneas, volúmenes y cortes.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 18 7v8l-6 6-6-6V7Z"/><path d="M9.5 10.5h1.5M13 10.5h1.5M10.5 15h3"/></svg><b>Visagismo:</b> armonía facial, accesorios, monturas y orientación capilar.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10l4 5-9 11-9-11Z"/><path d="M3 9.5h18M10 4.5 8.5 9.5l3.5 11 3.5-11L14 4.5"/></svg><b>Definición de estilo</b> según personalidad, actividades y objetivos.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.2a2 2 0 1 1 2 2v2.3"/><path d="M12 10.5 3 17h18Z"/></svg><b>Revisión del guardarropa:</b> prendas aprovechables, combinaciones y necesidades prioritarias.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 15 6.5 12 9.5 9 6.5Z"/><path d="M5.5 20.5 7.5 12.5h9l2 8"/></svg><b>Presencia y comunicación no verbal</b>, y códigos de vestimenta.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14v17H5Z"/><path d="M12 3.5v17M10 10.5v3M14 10.5v3M5 17.5h14"/></svg><b>Fondo de armario inteligente:</b> qué conservar, ajustar, sustituir o incorporar, y cómo combinar para cada contexto.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 3.5 6 6-5 2.2-3.2-3.2Z"/><path d="m12.3 8.5-8.3 8.3 3.2 3.2 8.3-8.3"/></svg><b>Taller práctico de automaquillaje</b> de 2 h 30 min: piel, tonos, técnicas y adaptación a tus necesidades.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 21V12.5h7V21Z"/><path d="M10 12.5V7.8L14 4v8.5"/><path d="M8.5 16h7"/></svg><b>Belleza estratégica:</b> peinado, coloración, maquillaje o grooming, monturas y cuidado personal.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h8l-.6 6.5a3.4 3.4 0 0 1-6.8 0Z"/><path d="M12 13.5v6M8.5 20.5h7M8.4 8h7.2"/></svg><b>Etiqueta y saber estar:</b> saludos, presentaciones, lenguaje corporal, reuniones y eventos.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 21 8.5 12 13.5 3 8.5Z"/><path d="m3 12.5 9 5 9-5M3 16.5l9 5 9-5"/></svg><b>Construcción de looks</b> con tus prendas y planificación de compras futuras, con referencias en el Style Book.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v15H4Z"/><path d="M4 10h16M8 3v5M16 3v5"/><path d="m9.5 15 2 2 3.5-3.5"/></svg><b>Seguimiento virtual a los 30 días</b> para revisar avances y aclarar dudas.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h13v17H6l-1.5-1.5V5Z"/><path d="M4.5 19V5M12.5 3.5v7l2-1.6 2 1.6v-7"/></svg><b>Style Book personalizado:</b> paleta cromática, análisis corporal y facial, estilo, guardarropa, accesorios y presencia.</li>
+    </ul>
+  </div>
+  <div class="c frame" style="bottom:52px;padding:18px 26px">
+    <div class="eyebrow" style="margin-bottom:6px;color:var(--red)">Qué te llevas</div>
+    <p class="lead" style="font-size:17px">Criterios claros para vestir con seguridad, aprovechar lo que ya tienes y planificar futuras compras.</p>
+    <p class="small" style="margin-top:6px">No incluye acompañamiento a tiendas.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">09</span></div>
+</section>
+
+<!-- 10 SIGNATURE · APERTURA -->
+<section class="page onphoto">
+  <div class="ph" style="inset:0"><img src="assets/img/signature.jpg" alt="Jennifer Garcés"></div>
+  <div class="shade" style="background:linear-gradient(180deg,rgba(29,30,32,.4) 0%,rgba(29,30,32,.08) 28%,rgba(29,30,32,.8) 62%,rgba(29,30,32,.96) 100%)"></div>
+  <div class="rh"><span>Experiencia insignia</span><span>03</span></div>
+  <div class="c" style="bottom:62px;color:var(--ivory)">
+    <div class="numrow"><span class="num">03</span><svg class="medal" width="36" height="47" viewBox="0 0 40 52" aria-label="Nivel oro"><defs><linearGradient id="mo03" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEE3C6"/><stop offset=".38" stop-color="#CDB27A"/><stop offset=".55" stop-color="#A88F5C"/><stop offset=".72" stop-color="#85703F"/><stop offset="1" stop-color="#DCC89A"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#85703F"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mo03)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg></div>
+    <div class="eyebrow" style="margin:14px 0 6px">Nuestra experiencia insignia</div>
+    <div style="font-family:var(--serif);font-size:32px;line-height:1">The</div>
+    <div class="script" style="font-size:104px;color:var(--ivory);margin:-4px 0 4px -3px">Signature</div>
+    <div class="script" style="font-size:58px;line-height:.9;text-align:right;color:var(--ivory);margin-top:-6px">Experience</div>
+    <p class="body" style="margin-top:20px;max-width:470px">Para quienes desean una transformación integral con acompañamiento de principio a fin. No se trata de comprar más, sino de construir un guardarropa que responda a tu identidad, tus necesidades y tus aspiraciones.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">10</span></div>
+</section>
+
+<!-- 11 SIGNATURE · FASES 1-4 -->
+<section class="page">
+  <div class="rh"><span>03 · The Signature Experience</span><span>El proceso</span></div>
+  <div class="c" style="top:76px">
+    <div class="eyebrow" style="margin-bottom:12px">Siete fases · I</div>
+    <h2 style="font-size:38px">De la estrategia <em class="r">a la implementación.</em></h2>
+  </div>
+  <div class="c" style="top:226px;border-top:1px solid var(--ink)">
+    <div class="row"><div><span class="num">01</span></div><div><h3>Descubrimiento</h3><p class="body">Entrevista, diagnóstico de imagen, objetivos, hábitos y contextos de uso.</p></div></div>
+    <div class="row"><div><span class="num">02</span></div><div><h3>Estrategia personal</h3><p class="body">Colorimetría, morfología corporal y facial, visagismo, definición de estilo, asesoría capilar y de maquillaje o grooming, monturas y presencia personal. Incluye el taller práctico de automaquillaje de 2 h 30 min, con adaptación a contextos de día y noche cuando corresponda al perfil.</p></div></div>
+    <div class="row"><div><span class="num">03</span></div><div><h3>Curaduría del guardarropa</h3><p class="body">Revisión profunda de prendas y accesorios: combinaciones, vacíos y prioridades de inversión. Construimos un fondo de armario inteligente con piezas que conviene conservar, ajustar o sustituir y una lista priorizada de necesidades.</p></div></div>
+    <div class="row"><div><span class="num">04</span></div><div><h3>Planificación de compras</h3><p class="body">Presupuesto de vestuario, selección de tiendas y preselección de prendas según diagnóstico. Antes de las jornadas hacemos la curaduría de tiendas, prendas, calzado y accesorios para optimizar tu tiempo y evitar compras impulsivas.</p></div></div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">11</span></div>
+</section>
+
+<!-- 12 SIGNATURE · FASES 5-7 -->
+<section class="page">
+  <div class="rh"><span>03 · The Signature Experience</span><span>El proceso</span></div>
+  <div class="ph" style="left:48px;right:48px;top:66px;height:280px"><img src="assets/img/shopping.jpg" alt=""></div>
+  <div class="c" style="top:368px"><div class="eyebrow">Siete fases · II</div></div>
+  <div class="c" style="top:392px;border-top:1px solid var(--ink)">
+    <div class="row"><div><span class="num">05</span></div><div><h3>Personal Shopping</h3><p class="body">Dos jornadas de acompañamiento individual en tiendas, con duración y ruta acordadas. Evaluamos ajuste, calidad, versatilidad y coherencia de cada compra.</p></div></div>
+    <div class="row"><div><span class="num">06</span></div><div><h3>Construcción de looks</h3><p class="body">Combinaciones para los contextos acordados, accesorios, cuidado personal, etiqueta y comunicación no verbal: saludos, postura, códigos de vestimenta y saber estar.</p></div></div>
+    <div class="row"><div><span class="num">07</span></div><div><h3>Entrega de tu Style Book</h3><p class="body">La estrategia de imagen, los resultados del diagnóstico y las recomendaciones de compras y looks trabajados, para aplicar lo aprendido de forma autónoma.</p></div></div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">12</span></div>
+</section>
+
+<!-- 13 STYLE BOOK -->
+<section class="page dark">
+  <div class="ph" style="left:0;right:0;top:0;height:320px"><img src="assets/img/stylebook.jpg" alt=""></div>
+  <div class="c" style="top:346px">
+    <div class="eyebrow" style="margin-bottom:10px">Contenido de tu Style Book Signature</div>
+    <h2 style="font-size:34px">Tu estilo, <em class="r">más allá de la experiencia.</em></h2>
+    <ul class="inc" style="margin-top:14px;column-count:2;column-gap:28px">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5h10l4 5-9 11-9-11Z"/><path d="M3 9.5h18M10 4.5 8.5 9.5l3.5 11 3.5-11L14 4.5"/></svg>Identidad visual y objetivos de imagen.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h5v17H4Z"/><path d="m9 7.5 4.3-2.3 6.2 12.4-4.6 2.4"/><path d="M6.5 17.5h0"/></svg>Paleta cromática y pautas de combinación.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5l-1 6 4.5 11h-12l4.5-11Z"/><path d="M10.5 9.5h3"/></svg>Siluetas, cortes y proporciones recomendadas.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 3.5 6 6-5 2.2-3.2-3.2Z"/><path d="m12.3 8.5-8.3 8.3 3.2 3.2 8.3-8.3"/></svg>Cabello, maquillaje o grooming y accesorios.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.2a2 2 0 1 1 2 2v2.3"/><path d="M12 10.5 3 17h18Z"/></svg>Prendas clave, combinaciones y prioridades de compra.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v12h-17Z"/><path d="M9 7.5v-3h6v3M3.5 12.5h17M11 12.5v2h2v-2"/></svg>Recomendaciones para tus contextos personales y profesionales.</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4ZM13 4h7v7h-7ZM4 13h7v7H4ZM13 13h7v7h-7Z"/></svg>Lookbook integrado con los looks trabajados y pautas para reproducirlos.</li>
+    </ul>
+  </div>
+  <div class="c" style="bottom:54px;padding-top:12px;border-top:1px solid var(--line-dark);display:grid;grid-template-columns:130px 1fr;gap:16px">
+    <div class="eyebrow">Seguimiento virtual incluido</div>
+    <p class="body" style="font-size:10.5px">A los 30 días de finalizar realizamos una sesión virtual para revisar la aplicación de tu estrategia, resolver dudas y orientar ajustes dentro del alcance contratado.</p>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">13</span></div>
+</section>
+
+<!-- 14 COMPARATIVA -->
+<section class="page linen">
+  <div class="rh"><span>Consultoría privada</span><span>Comparativa</span></div>
+  <div class="c" style="top:76px">
+    <div class="eyebrow" style="margin-bottom:12px">Qué diferencia a Signature</div>
+    <h2 style="font-size:34px">La consultoría te da una estrategia. <em class="r">Signature la implementa contigo.</em></h2>
+  </div>
+  <style>
+    .cmp{position:absolute;left:var(--m);top:256px;width:calc(100% - 88px);border-collapse:collapse;font-size:9.5px}
+    .cmp th{font-family:var(--serif);font-weight:400;font-size:16px;text-align:center;padding:0 4px 10px;vertical-align:bottom;border-bottom:1px solid var(--ink)}
+    .cmp th.sig{color:var(--red)}
+    .cmp td{padding:9px 4px;border-bottom:1px solid var(--line);text-align:center;color:var(--gunmetal);line-height:1.3}
+    .cmp td:first-child{text-align:left;color:var(--ink);font-size:10px;width:170px;padding-left:0}
+    .cmp td.sig{background:rgba(247,244,239,.65);color:var(--ink)}
+    .cmp .y{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+    .cmp .n{color:#B5B1A6}
+  </style>
+  <table class="cmp">
+    <tr><th></th><th><svg class="medal" width="26" height="34" viewBox="0 0 40 52" aria-label="Nivel bronce"><defs><linearGradient id="mt1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D6B089"/><stop offset=".38" stop-color="#A97C4E"/><stop offset=".55" stop-color="#7A5434"/><stop offset=".72" stop-color="#5C3E25"/><stop offset="1" stop-color="#C08F60"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#5C3E25"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mt1)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg><br>Virtual</th><th><svg class="medal" width="26" height="34" viewBox="0 0 40 52" aria-label="Nivel plata"><defs><linearGradient id="mt2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4F4F2"/><stop offset=".38" stop-color="#CFCFCB"/><stop offset=".55" stop-color="#9C9C98"/><stop offset=".72" stop-color="#6E6E6B"/><stop offset="1" stop-color="#DEDEDA"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#6E6E6B"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mt2)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg><br>Presencial</th><th class="sig"><svg class="medal" width="26" height="34" viewBox="0 0 40 52" aria-label="Nivel oro"><defs><linearGradient id="mt3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEE3C6"/><stop offset=".38" stop-color="#CDB27A"/><stop offset=".55" stop-color="#A88F5C"/><stop offset=".72" stop-color="#85703F"/><stop offset="1" stop-color="#DCC89A"/></linearGradient></defs><path d="M11 28 6 50l7-4 4 6 4-20ZM29 28l5 22-7-4-4 6-4-20Z" fill="#85703F"/><path d="M20 1.5 33.1 7v0l5.4 13L33.1 33 20 38.5 6.9 33 1.5 20 6.9 7Z" fill="url(#mt3)"/><path d="M20 6.5 29.5 10.5l4 9.5-4 9.5-9.5 4-9.5-4-4-9.5 4-9.5Z" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".7"/><path d="M20 12.5 27.5 20 20 27.5 12.5 20Z" fill="none" stroke="rgba(29,30,32,.45)" stroke-width=".8"/><path d="M20 16.5 23.5 20 20 23.5 16.5 20Z" fill="rgba(255,255,255,.45)"/></svg><br>Signature</th></tr>
+    <tr><td>Entrevista y diagnóstico</td><td><span class="y"></span></td><td><span class="y"></span></td><td class="sig"><span class="y"></span></td></tr>
+    <tr><td>Colorimetría</td><td>Orientación virtual</td><td>Presencial</td><td class="sig">Presencial</td></tr>
+    <tr><td>Morfología y visagismo</td><td>A partir de imágenes</td><td>Presencial</td><td class="sig">Presencial</td></tr>
+    <tr><td>Fondo de armario inteligente</td><td><span class="y"></span></td><td><span class="y"></span></td><td class="sig"><span class="y"></span></td></tr>
+    <tr><td>Revisión del guardarropa</td><td class="n">—</td><td><span class="y"></span></td><td class="sig">Revisión profunda</td></tr>
+    <tr><td>Taller de automaquillaje (2 h 30)</td><td>Adaptado</td><td><span class="y"></span></td><td class="sig"><span class="y"></span></td></tr>
+    <tr><td>Etiqueta y comunicación no verbal</td><td><span class="y"></span></td><td><span class="y"></span></td><td class="sig"><span class="y"></span></td></tr>
+    <tr><td>Planificación de compras</td><td>Prioridades</td><td>Compras futuras</td><td class="sig">Curaduría previa</td></tr>
+    <tr><td>Personal Shopping</td><td class="n">—</td><td class="n">—</td><td class="sig">Dos jornadas</td></tr>
+    <tr><td>Construcción de looks</td><td>Lookbook</td><td>Con tus prendas</td><td class="sig">Con prendas y compras</td></tr>
+    <tr><td>Style Book personalizado</td><td><span class="y"></span></td><td><span class="y"></span></td><td class="sig">Edición Signature</td></tr>
+    <tr><td>Seguimiento a los 30 días</td><td><span class="y"></span></td><td><span class="y"></span></td><td class="sig"><span class="y"></span></td></tr>
+  </table>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">14</span></div>
+</section>
+
+<!-- 15 ACADEMY -->
+<section class="page">
+  <div class="rh"><span>04 · JTA Academy</span><span>Formación</span></div>
+  <div class="c" style="top:76px">
+    <span class="num">04</span>
+    <div class="eyebrow" style="margin:14px 0 10px">JTA Academy</div>
+    <h2 style="font-size:40px">Formación que <span class="kw kc">se aplica.<svg class="circ" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M128 5C86 1 30 4 11 20 -4 33 20 52 84 55c62 3 108-4 112-22 4-17-34-28-84-29-30-.6-56 2-74 7"/></svg></span></h2>
+    <p class="body" style="margin-top:14px;max-width:470px">Encuentros para reconocer los códigos de imagen relevantes para tu vida y tomar decisiones con mayor intención. Temáticas: color, estilo, guardarropa inteligente, marca personal, presencia ejecutiva y códigos de vestimenta.</p>
+  </div>
+  <div class="c" style="top:330px;display:grid;gap:14px">
+    <div class="frame" style="display:grid;grid-template-columns:150px 1fr;gap:18px"><div><div class="eyebrow" style="color:var(--red);font-size:12px">Presencial · 1,5 a 2 h</div><h3 style="margin-top:6px">Masterclass Exclusiva</h3></div><div><p class="body" style="font-size:10.5px">Herramientas de imagen estratégica, estilo y marca personal mediante ejemplos y recomendaciones aplicables.</p><p class="small" style="margin-top:5px">Mínimo 15 participantes.</p></div></div>
+    <div class="frame" style="display:grid;grid-template-columns:150px 1fr;gap:18px"><div><div class="eyebrow" style="color:var(--red);font-size:12px">Presencial · 3 a 5 h</div><h3 style="margin-top:6px">Workshop Especializado</h3></div><div><p class="body" style="font-size:10.5px">Explicación, ejercicios y aplicación práctica de una temática para trasladarla a tu guardarropa, comunicación o presencia profesional.</p><p class="small" style="margin-top:5px">Mínimo 10 participantes.</p></div></div>
+    <div class="frame" style="display:grid;grid-template-columns:150px 1fr;gap:18px"><div><div class="eyebrow" style="color:var(--red);font-size:12px">Virtual en vivo · 2 h</div><h3 style="margin-top:6px">Masterclass Online</h3></div><div><p class="body" style="font-size:10.5px">Conceptos de imagen estratégica, práctica de criterios de selección y resolución de inquietudes.</p><p class="small" style="margin-top:5px">Mínimo 20 participantes.</p></div></div>
+  </div>
+  <p class="c small" style="bottom:52px">Contenido, materiales y condiciones se confirman en cada convocatoria.</p>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">15</span></div>
+</section>
+
+<!-- 16 EXPERIENCIAS -->
+<section class="page linen">
+  <div class="ph" style="right:0;top:0;width:232px;height:792px"><img src="assets/img/experiencias.jpg" alt=""></div>
+  <div class="rh" style="right:276px"><span>05 · Experiencias</span><span></span></div>
+  <div class="c" style="right:276px;top:70px">
+    <span class="num">05</span>
+    <div class="eyebrow" style="margin:14px 0 10px">Experiencias exclusivas</div>
+    <h2 style="font-size:36px">Vivir la imagen <em class="r">en compañía.</em></h2>
+    <div style="margin-top:20px;border-top:1px solid var(--ink)">
+      <div style="padding:11px 0;border-bottom:1px solid var(--line)"><h3 style="font-size:18px">Brunch &amp; Style</h3><p class="body" style="font-size:10px;margin-top:3px">Imagen, inspiración y networking en una conversación guiada sobre estilo, cercana y elegante.</p></div>
+      <div style="padding:11px 0;border-bottom:1px solid var(--line)"><h3 style="font-size:18px">Luxury Shopping Day</h3><p class="body" style="font-size:10px;margin-top:3px">Ruta grupal por boutiques seleccionadas con orientación general de estilo. No sustituye una asesoría individual.</p></div>
+      <div style="padding:11px 0;border-bottom:1px solid var(--line)"><h3 style="font-size:18px">Mujeres Líderes Experience</h3><p class="body" style="font-size:10px;margin-top:3px">Identidad, seguridad, liderazgo y presencia profesional, sin renunciar a quien eres.</p></div>
+      <div style="padding:11px 0;border-bottom:1px solid var(--line)"><h3 style="font-size:18px">Gentlemen’s Style Club</h3><p class="body" style="font-size:10px;margin-top:3px">Presencia ejecutiva, códigos de vestimenta, cortes, accesorios y detalles de elegancia masculina.</p></div>
+      <div style="padding:11px 0;border-bottom:1px solid var(--line)"><h3 style="font-size:18px">Experiencias Privadas</h3><p class="body" style="font-size:10px;margin-top:3px">Diseño a medida para grupos y ocasiones especiales.</p></div>
+    </div>
+    <p class="small" style="margin-top:10px;font-size:8.5px">Alcance, consumos y logística se confirman en la propuesta de cada experiencia antes de reservar. Los beneficios de tiendas dependen de cada convocatoria.</p>
+  </div>
+  <div class="rf" style="right:276px"><span>Jennifer Te Asesora</span><span class="pg">16</span></div>
+</section>
+
+<!-- 17 CONTINUIDAD + TESTIMONIOS (placeholder) -->
+<section class="page">
+  <div class="rh"><span>Consultoría privada</span><span>Continuidad</span></div>
+  <div class="c" style="top:70px;display:grid;grid-template-columns:1fr 180px;gap:26px">
+    <div>
+      <div class="eyebrow" style="margin-bottom:10px">Continuidad y acompañamiento</div>
+      <h2 style="font-size:32px">Tu evolución <em class="r">no empieza de cero.</em></h2>
+      <p class="body" style="margin-top:12px;font-size:10.5px">Si ya eres cliente JTA, puedes solicitar una actualización de tu estrategia, revisión de guardarropa, Personal Shopping adicional o estilismo para una ocasión especial. Partimos de tu diagnóstico previo, sin repetir toda la asesoría. Se diseñan bajo solicitud.</p>
+    </div>
+    <div class="ph" style="position:relative;height:240px"><img src="assets/img/continuidad.jpg" alt="Jennifer Garcés"></div>
+  </div>
+  <div class="c" style="top:352px">
+    <div class="eyebrow" style="margin-bottom:10px">Testimonios</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div style="border:1px dashed var(--gold);padding:18px;height:160px;display:flex;flex-direction:column;justify-content:space-between"><div style="font-family:var(--serif);font-size:44px;line-height:.6;color:var(--red)">“</div><p class="lead" style="font-size:15px;color:var(--muted)">[Testimonio pendiente de carga]</p><p class="small">Nombre · Cargo o ciudad</p></div>
+      <div style="border:1px dashed var(--gold);padding:18px;height:160px;display:flex;flex-direction:column;justify-content:space-between"><div style="font-family:var(--serif);font-size:44px;line-height:.6;color:var(--red)">“</div><p class="lead" style="font-size:15px;color:var(--muted)">[Testimonio pendiente de carga]</p><p class="small">Nombre · Cargo o ciudad</p></div>
+    </div>
+    <div class="eyebrow" style="margin:24px 0 10px">Organizaciones que han confiado en la firma</div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px">
+      <div class="small" style="height:48px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center">Logo</div>
+      <div class="small" style="height:48px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center">Logo</div>
+      <div class="small" style="height:48px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center">Logo</div>
+      <div class="small" style="height:48px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center">Logo</div>
+      <div class="small" style="height:48px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:center">Logo</div>
+    </div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">17</span></div>
+</section>
+
+<!-- 18 CONDICIONES -->
+<section class="page linen">
+  <div class="rh"><span>Consultoría privada</span><span>Condiciones</span></div>
+  <div class="c" style="top:84px">
+    <div class="eyebrow" style="margin-bottom:12px">Condiciones de la consultoría privada</div>
+    <h2 style="font-size:38px">Claridad desde <em class="r">el primer día.</em></h2>
+  </div>
+  <div class="c" style="top:236px;border-top:1px solid var(--ink)">
+    <div style="display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)"><div class="eyebrow" style="font-size:12.5px;padding-top:1px">No incluye</div><p class="body" style="font-size:11px">Prendas, calzado, accesorios, peluquería, barbería, maquillaje ejecutado por terceros (distinto del taller incluido), sastrería, alimentación, parqueaderos, transporte del cliente ni gastos de viaje.</p></div>
+    <div style="display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)"><div class="eyebrow" style="font-size:12.5px;padding-top:1px">Servicios de terceros</div><p class="body" style="font-size:11px">Se presupuestan y aprueban por separado. La ejecución de cambios de look por aliados se acuerda aparte.</p></div>
+    <div style="display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)"><div class="eyebrow" style="font-size:12.5px;padding-top:1px">Proyectos internacionales</div><p class="body" style="font-size:11px">El cliente asume tiquetes, alojamiento, transporte interno, alimentación y logística.</p></div>
+    <div style="display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)"><div class="eyebrow" style="font-size:12.5px;padding-top:1px">Antes de contratar</div><p class="body" style="font-size:11px">Confirmamos fechas, jornadas, entregables y condiciones de pago.</p></div>
+    <div style="display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)"><div class="eyebrow" style="font-size:12.5px;padding-top:1px">Taller de automaquillaje</div><p class="body" style="font-size:11px">Se adapta al perfil y a las necesidades de cada persona.</p></div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">18</span></div>
+</section>
+
+<!-- 19 RESERVA / CONTACTO -->
+<section class="page onphoto">
+  <div class="ph" style="inset:0"><img src="assets/img/contacto.jpg" alt="Jennifer Garcés"></div>
+  <div class="shade" style="background:linear-gradient(180deg,rgba(29,30,32,0) 28%,rgba(29,30,32,.78) 56%,rgba(29,30,32,.96) 100%)"></div>
+  <div class="c" style="bottom:58px;color:var(--ivory)">
+    <div class="eyebrow" style="margin-bottom:12px">Reserva tu experiencia</div>
+    <h2 style="font-size:46px">Cuéntanos qué deseas <span class="kw kc">transformar.<svg class="circ" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M128 5C86 1 30 4 11 20 -4 33 20 52 84 55c62 3 108-4 112-22 4-17-34-28-84-29-30-.6-56 2-74 7"/></svg></span></h2>
+    <p class="body" style="margin-top:14px;max-width:440px">Te orientaremos hacia el servicio más adecuado. Atención presencial y virtual, en español e inglés, nacional e internacional.</p>
+    <div style="margin-top:22px;padding-top:16px;border-top:1px solid var(--line-dark);display:grid;grid-template-columns:1fr 1fr;gap:12px 24px">
+      <div><div class="eyebrow" style="font-size:12px">Escríbenos</div><div style="font-family:var(--serif);font-size:18px;margin-top:3px">hola@jenniferteasesora.com</div></div>
+      <div><div class="eyebrow" style="font-size:12px">WhatsApp</div><div style="font-family:var(--serif);font-size:18px;margin-top:3px">+57 304 437 4374 · +57 300 856 7898</div></div>
+      <div><div class="eyebrow" style="font-size:12px">Web</div><div style="font-family:var(--serif);font-size:18px;margin-top:3px">jenniferteasesora.com</div></div>
+      <div><div class="eyebrow" style="font-size:12px">Instagram</div><div style="font-family:var(--serif);font-size:18px;margin-top:3px">@jenniferteasesora</div></div>
+    </div>
+  </div>
+  <div class="rf"><span>Jennifer Te Asesora</span><span class="pg">19</span></div>
+</section>
+
+<!-- 20 CONTRAPORTADA -->
+<section class="page dark">
+  <div class="c" style="top:50%;transform:translateY(-50%);text-align:center">
+    <img src="assets/logo/firma-ivory.svg" style="width:250px" alt="Jennifer Garcés">
+    <div class="gold-rule" style="margin:24px auto 18px"></div>
+    <div class="eyebrow" style="font-size:12px">Imagen estratégica · Marca personal · Presencia ejecutiva</div>
+  </div>
+  <p class="c" style="bottom:30px;text-align:center;font-size:7.5px;line-height:1.6;color:rgba(247,244,239,.45)">Bogotá, Colombia · Atención nacional e internacional.</p>
+</section>
+
+<script>{const fitPages=()=>{const z=Math.min(1,(window.innerWidth-16)/612);document.querySelectorAll(".page").forEach(p=>p.style.zoom=z<1?z:"")};fitPages();addEventListener("resize",fitPages);addEventListener("beforeprint",()=>document.querySelectorAll(".page").forEach(p=>p.style.zoom=""))}</script>
+</body>
+</html>
